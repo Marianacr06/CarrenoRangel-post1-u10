@@ -18,7 +18,10 @@ mvn clean test
 El reporte se genera en target/site/jacoco/index.html (umbral 70% de lineas).
 
 ## Evidencias
-Coloca las capturas en img/:
-- img/checkpoint1-tests.png
-- img/checkpoint2-integration.png
-- img/checkpoint3-jacoco.png
+- CAPTURA1 (tests en verde)
+
+![CAPTURA1](img/CAPTURA1.png)
+
+- CAPTURA2 (integracion o repositorio)
+
+![CAPTURA2](img/CAPTURA2.png)
